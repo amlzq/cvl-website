@@ -5,7 +5,10 @@
   "type": "module",
   "description": "Chinese Variants Linter 产品网站（Vite + 原生 HTML/CSS/JS）",
   "scripts": {
+    "generate:pages": "node scripts/generate-product-pages.mjs",
+    "predev": "npm run generate:pages",
     "dev": "vite",
+    "prebuild": "npm run generate:pages",
     "build": "vite build",
     "preview": "vite preview"
   },

@@ -81,7 +81,7 @@ export default {
   'docs.nav.overview': 'Overview',
   'docs.nav.install': 'Installation',
   'docs.install.office': 'Microsoft Office',
-  'docs.install.desktop': 'Desktop',
+  'docs.install.desktop': 'macOS',
   'docs.nav.quickstart': 'Quick start',
   'docs.nav.browser': 'Browser extension',
   'docs.nav.office': 'Office add-in',

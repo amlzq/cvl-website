@@ -81,7 +81,7 @@ export default {
   'docs.nav.overview': '概覽',
   'docs.nav.install': '安裝',
   'docs.install.office': 'Microsoft Office',
-  'docs.install.desktop': 'Desktop',
+  'docs.install.desktop': 'macOS',
   'docs.nav.quickstart': '快速入門',
   'docs.nav.browser': 'Browser 擴充功能',
   'docs.nav.office': 'Office 增益集',
