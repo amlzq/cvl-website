@@ -131,32 +131,43 @@ onProductChange(() => {
 })
 
 const copyButtons = []
-document.querySelectorAll('.code-block').forEach((block) => {
-  const pre = block.querySelector('pre')
-  if (!pre) return
 
-  const button = document.createElement('button')
-  button.type = 'button'
-  button.className = 'copy-btn'
-  button.textContent = t('docs.copy')
-  const state = { value: 'idle' }
+function attachCopyButtons() {
+  document.querySelectorAll('.code-block').forEach((block) => {
+    if (block.querySelector('.copy-btn')) return
+    const pre = block.querySelector('pre')
+    if (!pre) return
 
-  button.addEventListener('click', async () => {
-    try {
-      await navigator.clipboard.writeText(pre.textContent.trim())
-      state.value = 'copied'
-    } catch {
-      state.value = 'fail'
-    }
-    button.textContent = t(state.value === 'copied' ? 'docs.copied' : 'docs.copyFail')
-    setTimeout(() => {
-      state.value = 'idle'
-      button.textContent = t('docs.copy')
-    }, 1600)
+    const button = document.createElement('button')
+    button.type = 'button'
+    button.className = 'copy-btn'
+    button.textContent = t('docs.copy')
+    const state = { value: 'idle' }
+
+    button.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(pre.textContent.trim())
+        state.value = 'copied'
+      } catch {
+        state.value = 'fail'
+      }
+      button.textContent = t(state.value === 'copied' ? 'docs.copied' : 'docs.copyFail')
+      setTimeout(() => {
+        state.value = 'idle'
+        button.textContent = t('docs.copy')
+      }, 1600)
+    })
+
+    block.appendChild(button)
+    copyButtons.push({ button, state })
   })
+}
 
-  block.appendChild(button)
-  copyButtons.push({ button, state })
+attachCopyButtons()
+
+document.addEventListener('productcontent:rendered', () => {
+  buildToc()
+  attachCopyButtons()
 })
 
 onLocaleChange(() => {

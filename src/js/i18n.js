@@ -8,6 +8,11 @@ import legalZhTW from './locales/legal-zh-tw.js'
 import legalZhHK from './locales/legal-zh-hk.js'
 import legalZhHant from './locales/legal-zh-hant.js'
 import legalEn from './locales/legal-en.js'
+import productZhCN from './locales/product-zh-cn.js'
+import productZhTW from './locales/product-zh-tw.js'
+import productZhHK from './locales/product-zh-hk.js'
+import productZhHant from './locales/product-zh-hant.js'
+import productEn from './locales/product-en.js'
 
 export const LOCALES = [
   { code: 'zh-cn', label: '简体中文', htmlLang: 'zh-CN' },
@@ -18,11 +23,11 @@ export const LOCALES = [
 ]
 
 const dictionaries = {
-  'zh-cn': { ...zhCN, ...legalZhCN },
-  'zh-tw': { ...zhTW, ...legalZhTW },
-  'zh-hk': { ...zhHK, ...legalZhHK },
-  'zh-hant': { ...zhHant, ...legalZhHant },
-  en: { ...en, ...legalEn },
+  'zh-cn': { ...zhCN, ...legalZhCN, ...productZhCN },
+  'zh-tw': { ...zhTW, ...legalZhTW, ...productZhTW },
+  'zh-hk': { ...zhHK, ...legalZhHK, ...productZhHK },
+  'zh-hant': { ...zhHant, ...legalZhHant, ...productZhHant },
+  en: { ...en, ...legalEn, ...productEn },
 }
 const storageKey = 'cvl-locale'
 const listeners = new Set()
@@ -47,12 +52,17 @@ export function t(key) {
   return dict?.[key] ?? dictionaries['zh-cn'][key] ?? key
 }
 
+function tWithFallback(key, fallbackKey) {
+  const value = t(key)
+  return value === key ? t(fallbackKey) : value
+}
+
 export function onLocaleChange(callback) {
   listeners.add(callback)
   return () => listeners.delete(callback)
 }
 
-function applyTranslations() {
+export function applyTranslations() {
   document.querySelectorAll('[data-i18n]').forEach((el) => {
     el.textContent = t(el.dataset.i18n)
   })
@@ -70,9 +80,13 @@ function applyTranslations() {
   })
 
   const page = document.body.dataset.page
-  document.title = t(`meta.${page}.title`)
+  const product = document.body.dataset.product
+  const scopedKey = product ? `meta.${page}.${product}` : `meta.${page}`
+  document.title = tWithFallback(`${scopedKey}.title`, `meta.${page}.title`)
   const description = document.querySelector('meta[name="description"]')
-  if (description) description.setAttribute('content', t(`meta.${page}.desc`))
+  if (description) {
+    description.setAttribute('content', tWithFallback(`${scopedKey}.desc`, `meta.${page}.desc`))
+  }
 
   const config = LOCALES.find((item) => item.code === currentLocale)
   document.documentElement.lang = config.htmlLang
@@ -86,7 +100,7 @@ function applyTranslations() {
   if (currentLabel) currentLabel.textContent = config.label
 }
 
-function buildLanguageMenu() {
+export function buildLanguageMenu() {
   const list = document.getElementById('locale-list')
   if (!list) return
 

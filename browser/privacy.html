@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN" class="js">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('cvl-theme')
+          if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+          document.documentElement.dataset.theme = t
+        } catch (e) {}
+      })()
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="CVL Browser 扩展隐私权政策。" />
+    <title>Browser 扩展隐私权政策 · 中文变体检查器 CVL</title>
+    <link rel="icon" type="image/png" sizes="16x16" href="/icon/16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/icon/32.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/icon/48.png" />
+    <link rel="apple-touch-icon" sizes="96x96" href="/icon/96.png" />
+    <link rel="apple-touch-icon" sizes="128x128" href="/icon/128.png" />
+    <link rel="stylesheet" href="/src/css/base.css" />
+    <link rel="stylesheet" href="/src/css/docs.css" />
+    <script type="module" src="/src/js/shell.js"></script>
+    <script type="module" src="/src/js/common.js"></script>
+    <script type="module" src="/src/js/product-content.js"></script>
+  </head>
+  <body data-page="privacy" data-product="browser">
+    <main>
+      <div class="docs-hero">
+        <div class="container">
+          <h1 data-i18n="page.privacy.browser">Browser 扩展隐私权政策</h1>
+        </div>
+      </div>
+      <div class="container docs-shell legal-shell">
+        <article class="docs-content legal-content"></article>
+      </div>
+    </main>
+  </body>
+</html>

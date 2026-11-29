@@ -3,7 +3,8 @@
 Chinese Variants Linter（中文变体检查器）的产品网站。基于 Vite 的纯静态站点，使用原生 HTML + CSS + JavaScript，无前端框架。
 
 - 首页：`index.html`
-- 文档：`docs.html`
+- 通用页面：`docs.html`、`privacy.html`、`terms.html`
+- 产品页面：`browser/{docs,privacy,terms}.html`、`macos/{docs,privacy,terms}.html`、`ms-office/{docs,privacy,terms}.html`
 - 域名：`cvl.zeaon.dev`
 - 发布：GitHub Pages
 - 国际化：五种语言（简体中文、中文（台湾）、中文（香港）、繁体中文、英文），字典位于 `src/js/locales/`，选择结果保存在 localStorage
@@ -22,7 +23,7 @@ npm run build
 npm run preview
 ```
 
-构建产物位于 `dist/`，包含 `index.html`、`docs.html` 以及 `CNAME`。
+构建产物位于 `dist/`，包含首页、通用页面、九个产品页面以及 `CNAME`。
 
 ## 发布到 GitHub Pages
 
