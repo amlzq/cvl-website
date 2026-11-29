@@ -1,6 +1,6 @@
 export default {
   'meta.home.title': '中文變體檢查器 CVL · 讓每一處中文都符合目標地區用語',
-  'meta.home.desc': '中文變體檢查器（CVL）在輸入時檢查簡繁字形與兩岸三地用詞差異，提供就地取代建議。支援瀏覽器擴充功能、Office 增益集與 macOS 應用程式，文字只在本機處理。',
+  'meta.home.desc': '中文變體檢查器（CVL）在輸入時檢查簡繁字形與兩岸三地用詞差異，提供就地取代建議。支援瀏覽器擴充功能、Office 增益集與 Desktop 應用程式，文字只在本機處理。',
   'meta.docs.title': '使用文件 · 中文地區用詞檢查 CVL',
   'meta.docs.desc': '中文地區用詞檢查 CVL 使用文件：瀏覽器擴充功能的安裝、使用、詞庫自訂與常見問題。',
 
@@ -47,7 +47,7 @@ export default {
   'features.4.desc': '允許詞與自訂詞組按地區分開儲存，支援 CSV 和 OpenCC 詞條格式匯入匯出。',
 
   'products.title': '選擇適合你的平台',
-  'products.desc': '瀏覽器、Word 或 macOS，共用同一套檢查規則與詞庫思路。',
+  'products.desc': '瀏覽器、Word 或 Desktop，共用同一套檢查規則與詞庫思路。',
   'products.browser.title': 'Browser 擴充功能',
   'products.browser.desc': '在網頁編輯區即時檢查 textarea、input 與 contenteditable 內容，頁面內標記並就地取代。',
   'products.browser.f1': '輸入後自動檢查，貼上立即檢查',
@@ -70,7 +70,7 @@ export default {
 
   'steps.title': '三步開始檢查',
   'steps.1.title': '選擇平台',
-  'steps.1.desc': '安裝瀏覽器擴充功能、Word 增益集或 macOS 選單列應用程式，按儲存庫說明啟用。',
+  'steps.1.desc': '安裝瀏覽器擴充功能、Word 增益集或 Desktop 選單列應用程式，按儲存庫說明啟用。',
   'steps.2.title': '設定目標地區',
   'steps.2.desc': '選擇簡體中文、中文（台灣）、中文（香港）或繁體中文，調整檢測強度。',
   'steps.3.title': '輸入並確認',
@@ -81,7 +81,7 @@ export default {
   'docs.nav.overview': '概覽',
   'docs.nav.install': '安裝',
   'docs.install.office': 'Microsoft Office',
-  'docs.install.desktop': 'macOS',
+  'docs.install.desktop': 'Desktop',
   'docs.nav.quickstart': '快速入門',
   'docs.nav.browser': 'Browser 擴充功能',
   'docs.nav.office': 'Office 增益集',
@@ -117,7 +117,7 @@ export default {
   'docs.office.li3': '逐條確認取代，或保留原文。',
   'docs.office.note': '該項目為非官方實現，與 Microsoft 無關。功能範圍與已知限制見儲存庫 <code>docs/FEATURES.md</code>。',
 
-  'docs.desktop.intro': '中文變體檢查器的 macOS 版。常駐選單列，在任意應用程式的輸入框中檢查中文簡繁字形和地區用詞是否與目標地區一致，並提供就地取代。',
+  'docs.desktop.intro': '中文變體檢查器的 Desktop 版。常駐選單列，在任意應用程式的輸入框中檢查中文簡繁字形和地區用詞是否與目標地區一致，並提供就地取代。',
   'docs.desktop.btn': '開啟項目儲存庫（下載佔位） →',
   'docs.desktop.use': '使用',
   'docs.desktop.li1': '在選單列中選擇目標地區用語，在輸入框中直接看到即時標記與建議浮動視窗。',
@@ -143,7 +143,7 @@ export default {
   'docs.faq.a3': '支援簡體中文、中文（台灣）、中文（香港）和繁體中文四種目標地區用語。',
   'docs.faq.q4': '某些詞不想被提示怎麼辦？',
   'docs.faq.a4': '可在問題上選擇「忽略一次」，或把詞語加入允許詞。允許詞按目標地區分開儲存。',
-  'docs.faq.q5': 'macOS 上讀不到輸入框文字怎麼辦？',
+  'docs.faq.q5': 'Desktop 上讀不到輸入框文字怎麼辦？',
   'docs.faq.a5': '部分應用程式不提供文字讀取權限。此時可用全域快捷鍵對選取文字執行檢查或轉換。',
   'docs.faq.q6': '如何備份自訂詞庫？',
   'docs.faq.a6': '在設定中匯出為 CSV 或 OpenCC 詞條檔案；需要時再按對應地區匯入。',

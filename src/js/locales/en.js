@@ -1,6 +1,6 @@
 export default {
   'meta.home.title': 'CVL · Chinese Variants Linter',
-  'meta.home.desc': 'CVL checks simplified/traditional character forms and regional word choices as you type, with suggested fixes in place. Available as a browser extension, an Office add-in and a macOS app. Text stays on your device.',
+  'meta.home.desc': 'CVL checks simplified/traditional character forms and regional word choices as you type, with suggested fixes in place. Available as a browser extension, an Office add-in and a Desktop app. Text stays on your device.',
   'meta.docs.title': 'Documentation · CVL Chinese Variants Linter',
   'meta.docs.desc': 'CVL documentation: install and use the browser extension, customize dictionaries, and find answers to common questions.',
 
@@ -47,7 +47,7 @@ export default {
   'features.4.desc': 'Allowed terms and custom pairs are stored per region, with CSV and OpenCC import/export support.',
 
   'products.title': 'Choose your platform',
-  'products.desc': 'Browser, Word or macOS — all share the same checking rules and dictionary approach.',
+  'products.desc': 'Browser, Word or Desktop — all share the same checking rules and dictionary approach.',
   'products.browser.title': 'Browser extension',
   'products.browser.desc': 'Checks textarea, input and contenteditable fields on web pages in real time, with in-page marks and in-place replacement.',
   'products.browser.f1': 'Automatic checks on typing and pasting',
@@ -70,7 +70,7 @@ export default {
 
   'steps.title': 'Get started in three steps',
   'steps.1.title': 'Pick a platform',
-  'steps.1.desc': 'Install the browser extension, Word add-in or macOS menu bar app, then enable it as described in the repository.',
+  'steps.1.desc': 'Install the browser extension, Word add-in or Desktop menu bar app, then enable it as described in the repository.',
   'steps.2.title': 'Set the target region',
   'steps.2.desc': 'Choose Simplified Chinese, Chinese (Taiwan), Chinese (Hong Kong) or Traditional Chinese and adjust the checking strength.',
   'steps.3.title': 'Type and confirm',
@@ -81,7 +81,7 @@ export default {
   'docs.nav.overview': 'Overview',
   'docs.nav.install': 'Installation',
   'docs.install.office': 'Microsoft Office',
-  'docs.install.desktop': 'macOS',
+  'docs.install.desktop': 'Desktop',
   'docs.nav.quickstart': 'Quick start',
   'docs.nav.browser': 'Browser extension',
   'docs.nav.office': 'Office add-in',
@@ -117,7 +117,7 @@ export default {
   'docs.office.li3': 'Confirm each replacement or keep the original text.',
   'docs.office.note': 'This is an unofficial project, not affiliated with Microsoft. See <code>docs/FEATURES.md</code> in the repository for scope and known limitations.',
 
-  'docs.desktop.intro': 'The macOS version of CVL lives in the menu bar and checks character forms and regional wording in any input field, with in-place replacement.',
+  'docs.desktop.intro': 'The Desktop version of CVL lives in the menu bar and checks character forms and regional wording in any input field, with in-place replacement.',
   'docs.desktop.btn': 'Open the repository (download placeholder) →',
   'docs.desktop.use': 'Usage',
   'docs.desktop.li1': 'Choose the target region in the menu bar and see live marks and suggestion popovers in input fields.',
@@ -143,7 +143,7 @@ export default {
   'docs.faq.a3': 'Four targets: Simplified Chinese, Chinese (Taiwan), Chinese (Hong Kong) and Traditional Chinese.',
   'docs.faq.q4': 'How do I stop flagging a specific term?',
   'docs.faq.a4': 'Choose “ignore once” on the issue, or add the word to your allow list. Allow lists are stored per target region.',
-  'docs.faq.q5': 'What if the macOS app cannot read an input field?',
+  'docs.faq.q5': 'What if the Desktop app cannot read an input field?',
   'docs.faq.a5': 'Some apps do not expose text. In that case use the global shortcut to check or convert selected text.',
   'docs.faq.q6': 'How do I back up custom dictionaries?',
   'docs.faq.a6': 'Export to a CSV or OpenCC file in settings, then import it again for the matching region when needed.',

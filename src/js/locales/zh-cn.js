@@ -1,6 +1,6 @@
 export default {
   'meta.home.title': '中文变体检查器 CVL · 让每一处中文都符合目标地区用语',
-  'meta.home.desc': '中文变体检查器（CVL）在输入时检查简繁字形与两岸三地用词差异，提供就地替换建议。支持浏览器扩展、Office 加载项与 macOS 应用，文本只在本机处理。',
+  'meta.home.desc': '中文变体检查器（CVL）在输入时检查简繁字形与两岸三地用词差异，提供就地替换建议。支持浏览器扩展、Office 加载项与 Desktop 应用，文本只在本机处理。',
   'meta.docs.title': '使用文档 · 中文地区用语检查 CVL',
   'meta.docs.desc': '中文地区用语检查 CVL 使用文档：浏览器扩展的安装、使用、词库自定义与常见问题。',
 
@@ -47,7 +47,7 @@ export default {
   'features.4.desc': '允许词与自定义词组按地区分开保存，支持 CSV 和 OpenCC 词条格式导入导出。',
 
   'products.title': '选择适合你的平台',
-  'products.desc': '浏览器、Word 或 macOS，共用同一套检查规则与词库思路。',
+  'products.desc': '浏览器、Word 或 Desktop，共用同一套检查规则与词库思路。',
   'products.browser.title': 'Browser 扩展',
   'products.browser.desc': '在网页编辑区实时检查 textarea、input 与 contenteditable 内容，页面内标记并就地替换。',
   'products.browser.f1': '输入后自动检查，粘贴立即检查',
@@ -70,7 +70,7 @@ export default {
 
   'steps.title': '三步开始检查',
   'steps.1.title': '选择平台',
-  'steps.1.desc': '安装浏览器扩展、Word 加载项或 macOS 菜单栏应用，按仓库说明启用。',
+  'steps.1.desc': '安装浏览器扩展、Word 加载项或 Desktop 菜单栏应用，按仓库说明启用。',
   'steps.2.title': '设定目标地区',
   'steps.2.desc': '选择简体中文、中文（台湾）、中文（香港）或繁体中文，调整检测强度。',
   'steps.3.title': '输入并确认',
@@ -81,7 +81,7 @@ export default {
   'docs.nav.overview': '概览',
   'docs.nav.install': '安装',
   'docs.install.office': 'Microsoft Office',
-  'docs.install.desktop': 'macOS',
+  'docs.install.desktop': 'Desktop',
   'docs.nav.quickstart': '快速开始',
   'docs.nav.browser': 'Browser 扩展',
   'docs.nav.office': 'Office 加载项',
@@ -117,7 +117,7 @@ export default {
   'docs.office.li3': '逐条确认替换，或保留原文。',
   'docs.office.note': '该项目为非官方实现，与 Microsoft 无关。功能范围与已知限制见仓库 <code>docs/FEATURES.md</code>。',
 
-  'docs.desktop.intro': '中文变体检查器的 macOS 版。常驻菜单栏，在任意应用的输入框中检查中文简繁字形和地区用词是否与目标地区一致，并提供就地替换。',
+  'docs.desktop.intro': '中文变体检查器的 Desktop 版。常驻菜单栏，在任意应用的输入框中检查中文简繁字形和地区用词是否与目标地区一致，并提供就地替换。',
   'docs.desktop.btn': '打开项目仓库（下载占位） →',
   'docs.desktop.use': '使用',
   'docs.desktop.li1': '在菜单栏中选择目标地区用语，在输入框中直接看到实时标记与建议浮窗。',
@@ -143,7 +143,7 @@ export default {
   'docs.faq.a3': '支持简体中文、中文（台湾）、中文（香港）和繁体中文四种目标地区用语。',
   'docs.faq.q4': '某些词不想被提示怎么办？',
   'docs.faq.a4': '可在问题上选择「忽略一次」，或把词语加入允许词。允许词按目标地区分开保存。',
-  'docs.faq.q5': 'macOS 上读不到输入框文本怎么办？',
+  'docs.faq.q5': 'Desktop 上读不到输入框文本怎么办？',
   'docs.faq.a5': '部分应用不提供文本读取权限。此时可用全局快捷键对选中文本执行检查或转换。',
   'docs.faq.q6': '如何备份自定义词库？',
   'docs.faq.a6': '在设置中导出为 CSV 或 OpenCC 词条文件；需要时再按对应地区导入。',

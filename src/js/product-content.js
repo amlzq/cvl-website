@@ -3,11 +3,11 @@ import { t, onLocaleChange } from './i18n.js'
 const product = document.body.dataset.product || 'browser'
 const page = document.body.dataset.page
 const content = document.querySelector('.docs-content')
-const legacyProduct = { browser: 'browser', macos: 'desktop', 'ms-office': 'office' }[product] || 'browser'
+const legacyProduct = ['browser', 'desktop', 'office'].includes(product) ? product : 'browser'
 
 const REPOS = {
-  macos: 'https://github.com/amlzq/cvl-for-mac',
-  'ms-office': 'https://github.com/amlzq/cvl-for-office',
+  desktop: 'https://github.com/amlzq/cvl-for-mac',
+  office: 'https://github.com/amlzq/cvl-for-office',
 }
 
 const STORES = [
@@ -52,14 +52,14 @@ function storeGrid() {
 }
 
 function repoGrid() {
-  const isMac = product === 'macos'
-  const titleKey = isMac ? 'docs.install.desktop' : 'docs.install.office'
-  const buttonKey = isMac ? 'docs.desktop.btn' : 'docs.office.btn'
-  const noteKey = isMac ? 'docs.macos.install.note' : 'docs.ms-office.install.note'
-  const icon = isMac
+  const isDesktop = product === 'desktop'
+  const titleKey = isDesktop ? 'docs.install.desktop' : 'docs.install.office'
+  const buttonKey = isDesktop ? 'docs.desktop.btn' : 'docs.office.btn'
+  const noteKey = isDesktop ? 'docs.desktop.install.note' : 'docs.office.install.note'
+  const icon = isDesktop
     ? 'https://www.google.com/s2/favicons?domain=apple.com&sz=128'
     : 'https://www.google.com/s2/favicons?domain=office.com&sz=128'
-  const label = isMac ? 'Apple' : 'Office'
+  const label = isDesktop ? 'Apple' : 'Office'
 
   return `
     <div class="platform-grid">
@@ -97,7 +97,7 @@ function quickstartSection() {
       heading(4, 'docs.browser.shortcut'),
       `<p>${t('docs.browser.shortcutP')}</p>`,
     )
-  } else if (product === 'macos') {
+  } else if (product === 'desktop') {
     parts.push(
       heading(4, 'docs.desktop.use'),
       '<ul>' +
@@ -146,20 +146,20 @@ function faqSection() {
 
   if (product === 'browser') {
     items.push(faqItem('docs.faq.q2', 'docs.faq.a2'))
-  } else if (product === 'macos') {
-    items.push(faqItem('docs.macos.faq.q2', 'docs.macos.faq.a2'))
+  } else if (product === 'desktop') {
+    items.push(faqItem('docs.desktop.faq.q2', 'docs.desktop.faq.a2'))
   } else {
-    items.push(faqItem('docs.ms-office.faq.q2', 'docs.ms-office.faq.a2'))
+    items.push(faqItem('docs.office.faq.q2', 'docs.office.faq.a2'))
   }
 
   items.push(faqItem('docs.faq.q3', 'docs.faq.a3'))
   items.push(
     faqItem(
       'docs.faq.q4',
-      product === 'ms-office' ? 'docs.ms-office.faq.a4' : 'docs.faq.a4',
+      product === 'office' ? 'docs.office.faq.a4' : 'docs.faq.a4',
     ),
   )
-  if (product === 'macos') items.push(faqItem('docs.faq.q5', 'docs.faq.a5'))
+  if (product === 'desktop') items.push(faqItem('docs.faq.q5', 'docs.faq.a5'))
   items.push(faqItem('docs.faq.q6', 'docs.faq.a6'))
 
   return `${heading(2, 'docs.nav.faq', 'faq')}\n    ${items.join('\n    ')}`

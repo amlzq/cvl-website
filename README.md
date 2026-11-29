@@ -4,7 +4,7 @@ Chinese Variants Linter（中文变体检查器）的产品网站。基于 Vite 
 
 - 首页：`index.html`
 - 通用页面：`docs.html`、`privacy.html`、`terms.html`
-- 产品页面：`browser/{docs,privacy,terms}.html`、`macos/{docs,privacy,terms}.html`、`ms-office/{docs,privacy,terms}.html`
+- 产品页面：`browser/{docs,privacy,terms}.html`、`desktop/{docs,privacy,terms}.html`、`office/{docs,privacy,terms}.html`
 - 域名：`cvl.zeaon.dev`
 - 发布：GitHub Pages
 - 国际化：五种语言（简体中文、中文（台湾）、中文（香港）、繁体中文、英文），字典位于 `src/js/locales/`，选择结果保存在 localStorage
