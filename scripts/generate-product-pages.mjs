@@ -1,11 +1,12 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import zhCN from '../src/js/locales/product-zh-cn.js'
+import siteZhCN from '../src/js/locales/zh-cn.js'
+import productZhCN from '../src/js/locales/product-zh-cn.js'
 
 const root = fileURLToPath(new URL('..', import.meta.url))
 const products = ['browser', 'desktop', 'office']
-const pages = ['docs', 'privacy', 'terms']
+const pages = ['index', 'docs', 'privacy', 'terms']
 
 const entities = {
   '&': '&amp;',
@@ -21,14 +22,18 @@ function escapeHtml(value) {
 
 for (const product of products) {
   for (const page of pages) {
-    const h1Key = `page.${page}.${product}`
+    const isIndex = page === 'index'
+    const h1Key = isIndex ? `index.${product}.title1` : `page.${page}.${product}`
     const values = {
       PRODUCT: product,
       PAGE: page,
-      TITLE: zhCN[`meta.${page}.${product}.title`],
-      DESCRIPTION: zhCN[`meta.${page}.${product}.desc`],
+      TITLE: productZhCN[`meta.${page}.${product}.title`],
+      DESCRIPTION: productZhCN[`meta.${page}.${product}.desc`],
       H1_KEY: h1Key,
-      H1_TEXT: zhCN[h1Key],
+      H1_TEXT: productZhCN[h1Key],
+      HERO_DESC: isIndex ? siteZhCN[`products.${product}.desc`] : '',
+      F1_TEXT: isIndex ? siteZhCN[`products.${product}.f1`] : '',
+      F1D_TEXT: isIndex ? productZhCN[`index.${product}.f1d`] : '',
     }
 
     for (const [key, value] of Object.entries(values)) {
