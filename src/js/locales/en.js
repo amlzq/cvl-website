@@ -76,16 +76,11 @@ export default {
   'steps.3.title': 'Type and confirm',
   'steps.3.desc': 'When you see a mark, replace it, ignore it once, or add the term to your allow list.',
 
-
-  'docs.hero.title': 'Documentation',
   'docs.nav.overview': 'Overview',
   'docs.nav.install': 'Installation',
   'docs.install.office': 'Microsoft Office',
   'docs.install.desktop': 'macOS',
   'docs.nav.quickstart': 'Quick start',
-  'docs.nav.browser': 'Browser extension',
-  'docs.nav.office': 'Office add-in',
-  'docs.nav.desktop': 'Desktop app',
   'docs.nav.dictionary': 'Dictionaries',
   'docs.nav.faq': 'FAQ',
 
@@ -94,7 +89,6 @@ export default {
   'docs.overview.callout': '<strong>Four target regions:</strong> Simplified Chinese, Chinese (Taiwan), Chinese (Hong Kong) and Traditional Chinese.',
 
   'docs.quick.s2': 'Set the target region',
-  'docs.quick.s2p': 'Choose a product above, open its settings and select the target Chinese region. See the product-specific notes below for more options.',
   'docs.quick.siteDefault': 'The "Check all sites by default" option is off by default. When enabled, it applies to all sites; the site switch below it can override that default for the current site. Turn on checking for the current site before you start.',
   'docs.quick.s3': 'Type and confirm',
   'docs.quick.s3p': 'Type, paste or select text in an editor with checking enabled; issues appear as in-page marks and suggestion popovers. Click an issue to replace it, ignore once, or add the word to your allow list.',
@@ -126,7 +120,6 @@ export default {
   'docs.desktop.li4': 'Allowed terms and custom pairs support CSV and OpenCC import/export.',
   'docs.desktop.local': 'Text is processed locally — no network access, no uploads.',
 
-  'docs.dict.intro': 'The browser extension offers allowed terms and custom pairs, stored separately per target region so one dictionary does not affect all regions.',
   'docs.dict.title1': 'Allowed terms and custom pairs',
   'docs.dict.li1': '<strong>Allowed terms:</strong> words you do not want flagged. Add them one by one or directly from an issue.',
   'docs.dict.li2': '<strong>Custom pairs:</strong> your own “original → target” mappings for proper nouns or industry terms.',
@@ -148,7 +141,6 @@ export default {
   'docs.faq.q6': 'How do I back up custom dictionaries?',
   'docs.faq.a6': 'Export to a CSV or OpenCC file in settings, then import it again for the matching region when needed.',
   'docs.nav.contact': 'Contact us',
-  'docs.contact.p': `Get help on <a href="https://github.com/amlzq/chinese-variants-linter/issues" target="_blank" rel="noopener noreferrer">GitHub issues</a>, or email <a href="mailto:support@zeaon.dev">support@zeaon.dev</a>.`,
 
   'docs.copy': 'Copy',
   'docs.copied': 'Copied',

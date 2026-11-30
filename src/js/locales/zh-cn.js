@@ -76,16 +76,11 @@ export default {
   'steps.3.title': '输入并确认',
   'steps.3.desc': '在编辑区看到标记后逐条替换、忽略一次，或把词语加入允许词。',
 
-
-  'docs.hero.title': '使用文档',
   'docs.nav.overview': '概览',
   'docs.nav.install': '安装',
   'docs.install.office': 'Microsoft Office',
   'docs.install.desktop': 'macOS',
   'docs.nav.quickstart': '快速开始',
-  'docs.nav.browser': 'Browser 扩展',
-  'docs.nav.office': 'Office 加载项',
-  'docs.nav.desktop': 'Desktop 应用',
   'docs.nav.dictionary': '词库与自定义',
   'docs.nav.faq': '常见问题',
 
@@ -94,7 +89,6 @@ export default {
   'docs.overview.callout': '<strong>四种目标地区用语：</strong>简体中文、中文（台湾）、中文（香港）、繁体中文。',
 
   'docs.quick.s2': '设定目标地区',
-  'docs.quick.s2p': '在页面上方选择产品，打开该产品的设置并选择目标中文地区用语。更多选项见下方产品说明。',
   'docs.quick.siteDefault': '「全站点默认开启检查」默认关闭；打开后所有站点默认生效，其下方的站点开关可针对当前站点单独覆盖。使用前请先为当前站点开启检查。',
   'docs.quick.s3': '输入并确认',
   'docs.quick.s3p': '在已启用检查的编辑区输入、粘贴或选中文本，问题会以页面内标记和建议浮层显示。点击问题即可替换、忽略一次，或将词语加入允许词。',
@@ -126,7 +120,6 @@ export default {
   'docs.desktop.li4': '允许词与自定义词组支持 CSV 和 OpenCC 词条格式导入导出。',
   'docs.desktop.local': '文本只在本机处理，不联网、不上传。',
 
-  'docs.dict.intro': '浏览器扩展提供允许词与自定义词组，并按目标地区分开保存，避免一套词库影响所有地区。',
   'docs.dict.title1': '允许词与自定义词组',
   'docs.dict.li1': '<strong>允许词：</strong>不希望被提示的词语，可逐条添加或在问题上直接加入。',
   'docs.dict.li2': '<strong>自定义词组：</strong>自己定义「原写法 → 目标写法」的对应关系，用于专有名词或行业术语。',
@@ -148,7 +141,6 @@ export default {
   'docs.faq.q6': '如何备份自定义词库？',
   'docs.faq.a6': '在设置中导出为 CSV 或 OpenCC 词条文件；需要时再按对应地区导入。',
   'docs.nav.contact': '联系我们',
-  'docs.contact.p': `可在 <a href="https://github.com/amlzq/chinese-variants-linter/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a> 获取帮助，或发送邮件至 <a href="mailto:support@zeaon.dev">support@zeaon.dev</a>。`,
 
   'docs.copy': '复制',
   'docs.copied': '已复制',

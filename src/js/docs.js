@@ -1,5 +1,4 @@
 import { t, onLocaleChange } from './i18n.js'
-import { onProductChange } from './products.js'
 
 const content = document.querySelector('.docs-content')
 const tocNav = document.getElementById('docs-toc-nav')
@@ -122,13 +121,6 @@ function buildToc() {
 buildToc()
 window.addEventListener('scroll', requestUpdate, { passive: true })
 window.addEventListener('resize', requestUpdate)
-
-onProductChange(() => {
-  requestAnimationFrame(() => {
-    buildToc()
-    window.scrollTo({ top: 0, behavior: 'smooth' })
-  })
-})
 
 const copyButtons = []
 

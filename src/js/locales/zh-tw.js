@@ -76,16 +76,11 @@ export default {
   'steps.3.title': '輸入並確認',
   'steps.3.desc': '在編輯區看到標記後逐條取代、忽略一次，或把詞語加入允許詞。',
 
-
-  'docs.hero.title': '使用文件',
   'docs.nav.overview': '概覽',
   'docs.nav.install': '安裝',
   'docs.install.office': 'Microsoft Office',
   'docs.install.desktop': 'macOS',
   'docs.nav.quickstart': '快速入門',
-  'docs.nav.browser': 'Browser 擴充功能',
-  'docs.nav.office': 'Office 增益集',
-  'docs.nav.desktop': 'Desktop 應用程式',
   'docs.nav.dictionary': '詞庫與自訂',
   'docs.nav.faq': '常見問題',
 
@@ -94,7 +89,6 @@ export default {
   'docs.overview.callout': '<strong>四種目標地區用語：</strong>簡體中文、中文（台灣）、中文（香港）、繁體中文。',
 
   'docs.quick.s2': '設定目標地區',
-  'docs.quick.s2p': '在頁面上方選擇產品，開啟該產品的設定並選擇目標中文地區用語。更多選項見下方產品說明。',
   'docs.quick.siteDefault': '「全網站預設開啟檢查」預設關閉；開啟後所有網站預設生效，其下方的網站開關可針對當前網站單獨覆蓋。使用前請先為當前網站開啟檢查。',
   'docs.quick.s3': '輸入並確認',
   'docs.quick.s3p': '在已啟用檢查的編輯區輸入、貼上或選取文字，問題會以頁面內標記和建議浮層顯示。點擊問題即可取代、忽略一次，或將詞語加入允許詞。',
@@ -126,7 +120,6 @@ export default {
   'docs.desktop.li4': '允許詞與自訂詞組支援 CSV 和 OpenCC 詞條格式匯入匯出。',
   'docs.desktop.local': '文字只在本機處理，不連網、不上傳。',
 
-  'docs.dict.intro': '瀏覽器擴充功能提供允許詞與自訂詞組，並按目標地區分開儲存，避免一套詞庫影響所有地區。',
   'docs.dict.title1': '允許詞與自訂詞組',
   'docs.dict.li1': '<strong>允許詞：</strong>不希望被提示的詞語，可逐條新增或在問題上直接加入。',
   'docs.dict.li2': '<strong>自訂詞組：</strong>自行定義「原寫法 → 目標寫法」的對應關係，用於專有名詞或產業術語。',
@@ -148,7 +141,6 @@ export default {
   'docs.faq.q6': '如何備份自訂詞庫？',
   'docs.faq.a6': '在設定中匯出為 CSV 或 OpenCC 詞條檔案；需要時再按對應地區匯入。',
   'docs.nav.contact': '聯絡我們',
-  'docs.contact.p': `可到 <a href="https://github.com/amlzq/chinese-variants-linter/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a> 尋求協助，或寄送電子郵件至 <a href="mailto:support@zeaon.dev">support@zeaon.dev</a>。`,
 
   'docs.copy': '複製',
   'docs.copied': '已複製',
