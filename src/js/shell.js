@@ -1,11 +1,24 @@
 import { applyTranslations, buildLanguageMenu } from './i18n.js'
 
 const product = document.body.dataset.product || 'browser'
-const page = document.body.dataset.page || 'docs'
 const base = `/${product}`
-const homeHref = `${base}/index.html`
-const docsHref = `${base}/docs.html`
-const homeActive = page === 'index'
+
+const productNav = [
+  { key: 'browser', label: 'Browser 扩展' },
+  { key: 'office', label: 'Office 加载项', disabled: true },
+  { key: 'desktop', label: 'Desktop 应用', disabled: true },
+]
+
+const navLinks = productNav
+  .map(({ key, label, disabled }) => {
+    const className = `nav-link${key === product ? ' is-active' : ''}${disabled ? ' is-disabled' : ''}`
+    const attrs = disabled
+      ? ' aria-disabled="true" data-tip="马上到来" data-i18n-tip="common.comingSoon"'
+      : ` href="/${key}/index.html"`
+    const tag = disabled ? 'span' : 'a'
+    return `          <${tag} class="${className}"${attrs} data-i18n="product.${key}">${label}</${tag}>`
+  })
+  .join('\n')
 
 const header = `
     <header class="site-header">
@@ -15,8 +28,7 @@ const header = `
           <span class="brand-text" data-i18n="brand.name">中文变体检查器</span>
         </a>
         <nav class="site-nav" id="site-nav" aria-label="主导航">
-          <a class="nav-link${homeActive ? ' is-active' : ''}" href="${homeHref}" data-i18n="nav.home">首页</a>
-          <a class="nav-link${homeActive ? '' : ' is-active'}" href="${docsHref}" data-i18n="nav.docs">文档</a>
+${navLinks}
         </nav>
         <div class="header-controls">
           <button class="icon-btn nav-toggle" type="button" data-i18n-aria-label="a11y.menu" aria-label="打开菜单" aria-expanded="false" aria-controls="site-nav">
@@ -42,16 +54,16 @@ const footer = `
               <li><a href="https://chromewebstore.google.com/detail/chinese-variants-linter/phnegnjebgcgjhdjedbpnejfplbfflbb" target="_blank" rel="noopener noreferrer">CVL for Chrome</a></li>
               <li><a href="https://addons.mozilla.org/en-US/firefox/addon/chinese-variants-linter/" target="_blank" rel="noopener noreferrer">CVL for Firefox</a></li>
               <li><a href="https://microsoftedge.microsoft.com/addons/detail/chinese-variants-linter/nbdholbmndoilmlepmgmfnnmoimcfibg" target="_blank" rel="noopener noreferrer">CVL for Edge</a></li>
-              <li><a href="/office/" data-i18n="product.office">Office 加载项</a></li>
-              <li><a href="/desktop/" data-i18n="product.desktop">Desktop 应用</a></li>
+              <li><span class="is-disabled" aria-disabled="true" data-tip="马上到来" data-i18n-tip="common.comingSoon" data-i18n="product.office">Office 加载项</span></li>
+              <li><span class="is-disabled" aria-disabled="true" data-tip="马上到来" data-i18n-tip="common.comingSoon" data-i18n="product.desktop">Desktop 应用</span></li>
             </ul>
           </div>
           <div class="footer-col">
             <h4 data-i18n="footer.docs">文档</h4>
             <ul>
               <li><a href="/browser/docs.html" data-i18n="product.browser">Browser 扩展</a></li>
-              <li><a href="/office/docs.html" data-i18n="product.office">Office 加载项</a></li>
-              <li><a href="/desktop/docs.html" data-i18n="product.desktop">Desktop 应用</a></li>
+              <li><span class="is-disabled" aria-disabled="true" data-tip="马上到来" data-i18n-tip="common.comingSoon" data-i18n="product.office">Office 加载项</span></li>
+              <li><span class="is-disabled" aria-disabled="true" data-tip="马上到来" data-i18n-tip="common.comingSoon" data-i18n="product.desktop">Desktop 应用</span></li>
             </ul>
           </div>
           <div class="footer-col">
