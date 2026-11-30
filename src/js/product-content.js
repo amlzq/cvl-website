@@ -187,11 +187,7 @@ function renderDocs() {
 function renderLegal() {
   const scopedKey = product === 'browser' ? `legal.${page}.body` : `legal.${product}.${page}.body`
   const scoped = t(scopedKey)
-  let html = scoped === scopedKey ? t(`legal.${page}.body`) : scoped
-  if (product === 'browser' && page === 'terms') {
-    html = html.replace('href="/privacy.html"', 'href="/browser/privacy.html"')
-  }
-  content.innerHTML = html
+  content.innerHTML = scoped === scopedKey ? t(`legal.${page}.body`) : scoped
 }
 
 function render() {

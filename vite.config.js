@@ -11,8 +11,6 @@ export default defineConfig({
     rollupOptions: {
       input: {
         home: resolve(root, 'index.html'),
-        privacy: resolve(root, 'privacy.html'),
-        terms: resolve(root, 'terms.html'),
         'browser-index': resolve(root, 'browser/index.html'),
         'browser-docs': resolve(root, 'browser/docs.html'),
         'browser-privacy': resolve(root, 'browser/privacy.html'),

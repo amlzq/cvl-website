@@ -36,7 +36,7 @@ export default {
   <li>You are responsible for dictionary files you import; make sure you have the right to use their contents.</li>
 </ul>
 <h3>4. Your data</h3>
-<p>The extension does not collect, transmit, or sell your data. Settings and dictionaries stay in your browser's local storage. See the <a href="/privacy.html">Privacy Policy</a> for details.</p>
+<p>The extension does not collect, transmit, or sell your data. Settings and dictionaries stay in your browser's local storage. See the <a href="/browser/privacy.html">Privacy Policy</a> for details.</p>
 <h3>5. Open source and third-party components</h3>
 <p>The extension is open source under the MIT License; the source code and full license are in the project repository. Script conversion uses open-source components such as OpenCC, whose license notices ship with the extension in <code>THIRD_PARTY_LICENSES.txt</code>.</p>
 <h3>6. Disclaimer and limitation of liability</h3>
