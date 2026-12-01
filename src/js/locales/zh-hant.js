@@ -33,7 +33,7 @@ export default {
   'demo.fixed': '已替換',
   'demo.kindWord': '用詞',
   'demo.kindForm': '字形',
-  'demo.sentence': '这款<span class="issue" data-tip="地區用詞">软件</span>可以帮助团队快速完成设定，并同步到<span class="issue" data-tip="地區用詞">云端</span>。详细说明请查看帮助<span class="issue" data-tip="字形差異">里面</span>。',
+  'demo.sentence': '<span class="issue" data-tip="地區用詞">软件</span>在<span class="issue" data-tip="地區用詞">云端</span><span class="issue" data-tip="字形差異">里面</span>。',
 
   'features.title': '為跨地區中文編輯而設計',
   'features.desc': '不改變你的寫作流程，只在發現差異時給出明確、可確認的建議。',

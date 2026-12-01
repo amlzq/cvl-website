@@ -131,6 +131,12 @@ h3[id] {
   padding: 88px 0;
 }
 
+.section-muted {
+  background: var(--bg-soft);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
 .section-head {
   max-width: 640px;
   margin-bottom: 40px;

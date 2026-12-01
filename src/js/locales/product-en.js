@@ -1,5 +1,7 @@
 export default {
   'index.docs': 'Read the product docs',
+  'index.useDocs': 'User guide',
+  'index.stores': 'Stores',
   'index.features': 'See features',
   'meta.index.browser.title': 'Browser Extension · CVL Chinese Variants Linter',
   'meta.index.browser.desc': 'CVL browser extension checks character forms and regional wording in web editors in real time, with in-place suggestions. Text stays on your device.',

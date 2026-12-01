@@ -22,7 +22,7 @@ npm run build
 npm run preview
 ```
 
-构建产物位于 `dist/`，包含首页、十二个产品页面以及 `CNAME`。
+构建产物位于 `dist/`，包含首页、十二个产品页面以及 `CNAME`。其中 9 个文档 / 隐私 / 条款页面由 `npm run generate:pages` 生成；三个产品 `index.html` 为手工维护的差异化页面，不会被生成脚本覆盖。
 
 ## 发布到 GitHub Pages
 
@@ -31,7 +31,7 @@ npm run preview
 3. 若采用 Actions，可添加工作流执行 `npm ci && npm run build`，并用 `peaceiris/actions-gh-pages` 发布 `dist`。
 4. 在域名托管处将 `cvl.zeaon.dev` 的 CNAME 指向 GitHub Pages，`public/CNAME` 已包含该域名，构建时会复制到 `dist/` 根目录。
 
-> 安装 / 下载按钮目前指向各产品仓库地址，属于占位链接，后续可替换为商店或 Release 地址。
+> Desktop 与 Office 的安装 / 下载按钮目前指向各产品仓库地址，属于占位链接；Browser 页已接入 Chrome、Edge 与 Firefox 商店链接。
 
 ## 许可证
 

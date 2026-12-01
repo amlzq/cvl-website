@@ -33,7 +33,7 @@ export default {
   'demo.fixed': 'Replaced',
   'demo.kindWord': 'Word choice',
   'demo.kindForm': 'Character form',
-  'demo.sentence': '这款<span class="issue" data-tip="Regional wording">软件</span>可以帮助团队快速完成设定，并同步到<span class="issue" data-tip="Regional wording">云端</span>。详细说明请查看帮助<span class="issue" data-tip="Character form">里面</span>。',
+  'demo.sentence': '<span class="issue" data-tip="Regional wording">软件</span>在<span class="issue" data-tip="Regional wording">云端</span><span class="issue" data-tip="Character form">里面</span>。',
 
   'features.title': 'Built for cross-region Chinese editing',
   'features.desc': 'It stays out of your writing flow and only surfaces clear, confirmable suggestions when a difference is found.',

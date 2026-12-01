@@ -1,5 +1,7 @@
 export default {
   'index.docs': '阅读产品文档',
+  'index.useDocs': '使用文档',
+  'index.stores': '商店入口',
   'index.features': '了解功能',
   'meta.index.browser.title': 'Browser 扩展 · 中文变体检查器 CVL',
   'meta.index.browser.desc': 'CVL Browser 扩展在网页编辑区实时检查简繁字形与地区用词，提供就地替换建议，文本只在本机处理。',
